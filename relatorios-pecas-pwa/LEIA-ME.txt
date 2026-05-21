@@ -1,0 +1,21 @@
+APLICAÇÃO: Relatórios por Peça - Chevrolet (PWA)
+
+O que esta versão faz:
+- Instala como aplicativo no celular e no PC pelo navegador.
+- Continua funcionando em modo local se o Firebase não estiver configurado.
+- Sincroniza entre aparelhos quando você preencher o arquivo firebase-config.js.
+- Permite consultar, cadastrar, editar, excluir, copiar relatório e exportar/importar backup JSON.
+
+Como testar agora:
+1. Abra o arquivo index.html no navegador.
+2. A aplicação funcionará em modo local.
+
+Para sincronizar celular e PC de graça:
+1. Crie um projeto gratuito no Firebase.
+2. Crie um app Web dentro do projeto.
+3. Crie um Realtime Database.
+4. Copie a configuração do SDK para o arquivo firebase-config.js.
+5. Hospede a pasta no GitHub Pages, Netlify ou Firebase Hosting.
+
+Observação realista:
+Abrir apenas o arquivo index.html direto do computador pode não permitir instalação completa como PWA em todos os navegadores. Para instalar corretamente no celular/PC, o ideal é hospedar a pasta em um endereço HTTPS gratuito, como GitHub Pages ou Firebase Hosting.
